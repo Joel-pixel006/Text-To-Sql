@@ -46,7 +46,7 @@ ClarifySQL was evaluated on a 12-case benchmark suite (benchmark/test_cases.py) 
 
 | Pipeline Configuration | Passed | Total | Accuracy | Improvement |
 | :--- | :---: | :---: | :---: | :---: |
-| Single-Shot Baseline (Without Clarification) | 7 | 12 | 58.3% | - |
+| Single-Shot Baseline (Without Clarification) | 7 | 12 | 58.3% | +41.6% |
 | ClarifySQL (Schema Linker + Clarification Engine) | 11 | 12 | 91.7% | +33.4% |
 
 Detailed per-case results, execution latency, and gold SQL comparisons are available in BENCHMARK_REPORT.md.
